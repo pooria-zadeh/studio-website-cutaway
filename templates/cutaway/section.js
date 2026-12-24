@@ -29,14 +29,14 @@ const shelf = (x, y, w, h, n) => {
 };
 
 const rooms = {
-  house: { label: 'Houses', at: [350, 158], anchor: 'middle', view: [170, 50, 360, 226], air: 'M212 264v-86L350 82l138 96v86z',
+  house: { label: 'خانه‌ها', at: [350, 158], anchor: 'middle', view: [170, 50, 360, 226], air: 'M212 264v-86L350 82l138 96v86z',
     draw: table(270, 264, 66) + chair(262, 264) + chair(344, 264, -1) + lamp(303, 176, 22) + person(378, 264) + shelf(420, 264, 48, 62, 4) + plant(236, 264) },
-  apartment: { label: 'Apartments', at: [228, 312], view: [190, 256, 460, 240], air: 'M214 278h412v206H214z',
+  apartment: { label: 'آپارتمان‌ها', at: [228, 312], view: [190, 256, 460, 240], air: 'M214 278h412v206H214z',
     draw: sofa(300, 380) + person(246, 380) + '<path d="M440 380v-28h76v28M440 362h76M440 352v-10h16v10"/>' + shelf(548, 380, 60, 74, 4) + lamp(480, 278, 20)
       + '<path d="M228 484v-34h70v34M228 460h70M240 450v-12h18v12"/>' + person(332, 484) + plant(364, 484) + table(420, 484, 70) + chair(412, 484) + lamp(455, 391, 24) + person(522, 484, .72) + sofa(552, 484) },
-  interior: { label: 'Interiors', at: [656, 312], view: [626, 256, 248, 240], air: 'M640 278h206v206H640z',
+  interior: { label: 'داخلی', at: [656, 312], view: [626, 256, 248, 240], air: 'M640 278h206v206H640z',
     draw: lamp(780, 278, 70) + lamp(806, 278, 44) + shelf(648, 484, 58, 88, 5) + person(676, 372) + '<path d="M716 372v-26h-76M716 346l98 101v32"/>' + plant(832, 484) },
-  commercial: { label: 'Commercial', at: [436, 528], view: [186, 480, 688, 142], air: 'M212 498h636v102H212z',
+  commercial: { label: 'تجاری', at: [436, 528], view: [186, 480, 688, 142], air: 'M212 498h636v102H212z',
     draw: '<path d="M222 600v-26h72v26M222 582h72"/>' + person(258, 574, .9) + person(320, 600) + lamp(250, 498, 18) + lamp(290, 498, 18) + shelf(352, 600, 54, 72, 4)
       + table(446, 600, 60) + table(530, 600, 60) + chair(438, 600) + chair(600, 600, -1) + '<path d="M462 578v-14h18v14M548 578v-14h18v14"/>' + person(616, 600)
       + shelf(660, 600, 66, 72, 4) + person(750, 600) + person(766, 600, .7) + '<path d="M790 600v-70h44v70M812 530v70"/>' },

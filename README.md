@@ -12,6 +12,12 @@ To run a local server instead (needs [Node.js](https://nodejs.org) 18 or newer):
 
 Then open http://localhost:4000.
 
+## Language
+
+The site is in Persian and reads right to left. Project text, contact details and services are in `content/`. Menu labels, buttons and page headings are in `templates/cutaway/pages.js`. Years follow the Solar Hijri calendar.
+
+The English version is the first commit of this repository.
+
 ## Replace the sample content
 
 | What | Where |
@@ -54,4 +60,4 @@ Upload the contents of `dist/cutaway` to any static host.
 
 ## Credits
 
-The font, National Park, is included and open source (SIL Open Font License). Sample pictures and text were made for this repository. Sources of ideas are in `INSPIRATION.md`.
+The fonts are included and open source (SIL Open Font License): El Messiri for headings and Vazirmatn for text. Sample pictures and text were made for this repository. Sources of ideas are in `INSPIRATION.md`.
